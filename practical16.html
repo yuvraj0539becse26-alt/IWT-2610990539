@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pseudo</title>
+<style>
+a:hover{color:red}a:visited{color:purple}li:first-child{font-weight:bold}li:nth-child(even){background:#eee}
+input:focus{background:#ffc}p::first-letter{font-size:2em;color:teal}p::first-line{font-style:italic}
+h2::before{content:"★ ";color:gold}h2::after{content:" ★";color:gold}
+.req::after{content:" *";color:red}</style>
+</head>
+<body>
+<!-- Practical 16: pseudo-classes and pseudo-elements -->
+<h2>Pseudo Demo</h2>
+<p>This paragraph shows first-letter and first-line pseudo-elements on the page.</p>
+<ul><li>One</li><li>Two</li><li>Three</li><li>Four</li></ul>
+<a href="#">Hover me</a>
+<p><label class="req">Name</label> <input></p>
+</body>
+</html>
