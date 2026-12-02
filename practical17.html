@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animations</title>
+<style>
+body{font-family:Arial;text-align:center}
+img,.card{transition:transform .4s}.card:hover{transform:scale(1.1) rotate(3deg)}
+.card{width:180px;height:100px;margin:30px auto;background:#4a90d9;color:#fff;line-height:100px}
+button{padding:10px 20px;background:#222;color:#fff;border:0;transition:background .3s,transform .3s}
+button:hover{background:#e63946;transform:translateY(-4px)}
+.ball{width:50px;height:50px;border-radius:50%;background:orange;margin:20px auto;animation:bounce 1.2s infinite alternate}
+@keyframes bounce{from{transform:translateY(0)}to{transform:translateY(80px)}}
+@media(prefers-reduced-motion:reduce){.ball{animation:none}}</style>
+</head>
+<body>
+<!-- Practical 17: transform, transition, keyframes -->
+<h1>CSS Animations</h1><div class="card">Hover card</div>
+<button>Hover button</button><div class="ball"></div>
+</body>
+</html>
