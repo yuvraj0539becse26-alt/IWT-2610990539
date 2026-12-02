@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News Portal</title>
+<style>
+body{font-family:Arial;margin:0}header{background:#c00;color:#fff;padding:2vh 4vw}
+.wrap{display:flex;flex-direction:column;padding:2vw;gap:2vw}.box{background:#f2f2f2;padding:1.5rem}
+@media(min-width:600px){.wrap{flex-direction:row}.box{flex:1}}
+@media(min-width:1000px){.wrap{padding:4vw}.box{font-size:1.2rem}}</style>
+</head>
+<body>
+<!-- Practical 15: responsive -->
+<header><h1>Daily News</h1></header>
+<div class="wrap"><div class="box"><h2>Sports</h2><p>India wins the series.</p></div>
+<div class="box"><h2>Tech</h2><p>New AI tools launched.</p></div>
+<div class="box"><h2>Campus</h2><p>Fest begins Friday.</p></div></div>
+<!-- Resize the browser: 1 column below 600px, 3 columns above -->
+</body>
+</html>
