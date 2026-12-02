@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Portal</title>
+<style>
+body{font-family:Arial;margin:0}nav{background:#1a3c6e;padding:12px}nav a{color:#fff;margin-right:16px;text-decoration:none}
+nav a:hover{text-decoration:underline}section{padding:20px;max-width:700px;margin:auto}
+button{background:#1a3c6e;color:#fff;border:0;padding:8px 16px;border-radius:4px;cursor:pointer}
+input,textarea{display:block;width:100%;margin:6px 0 12px;padding:8px;box-sizing:border-box}
+#msg{color:green;font-weight:bold}</style>
+</head>
+<body>
+<!-- Practical 9: UI/UX -->
+<nav><a href="#home">Home</a><a href="#notices">Notices</a><a href="#feedback">Feedback</a></nav>
+<section id="home"><h1>Welcome, Student</h1><p>Check notices and send feedback below.</p></section>
+<section id="notices"><h2>Notices</h2><p>Mid-term exams start next month.</p></section>
+<section id="feedback"><h2>Feedback</h2>
+<form onsubmit="event.preventDefault();document.getElementById('msg').textContent='Thank you! Feedback submitted.';">
+<label for="n">Name</label><input id="n" required>
+<label for="f">Feedback</label><textarea id="f" required></textarea>
+<button>Send feedback</button></form><p id="msg" role="status"></p></section>
+</body>
+</html>
