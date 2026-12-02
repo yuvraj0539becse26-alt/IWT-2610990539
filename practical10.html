@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessible Portal</title>
+<style>:focus{outline:3px solid orange}.skip{position:absolute;left:-999px}.skip:focus{left:0}</style>
+</head>
+<body>
+<!-- Practical 10: accessibility -->
+<a class="skip" href="#main">Skip to main content</a>
+<header><nav aria-label="Main menu"><ul><li><a href="#main">Home</a></li><li><a href="#form">Contact</a></li></ul></nav></header>
+<main id="main"><h1>Student Portal</h1>
+<img src="campus.jpg" alt="Chitkara campus main building">
+<form id="form"><fieldset><legend>Contact us</legend>
+<label for="nm">Full name</label> <input id="nm" required aria-required="true"><br>
+<label for="em">Email</label> <input id="em" type="email" required aria-describedby="h"><small id="h">We never share your email.</small><br>
+<button type="submit">Send</button></fieldset></form></main>
+<footer><p>Use Tab to move, Enter to activate.</p></footer>
+</body>
+</html>
