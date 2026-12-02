@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registration Validated</title>
+
+</head>
+<body>
+<!-- Practical 7: HTML5 validation -->
+<h1>Student Registration</h1>
+<form action="#" method="post">
+<p><label>Name: <input type="text" name="name" required minlength="3" maxlength="30"></label></p>
+<p><label>Email: <input type="email" required></label></p>
+<p><label>Phone: <input type="tel" pattern="[6-9][0-9]{9}" title="10 digit number starting with 6-9" required></label></p>
+<p><label>Age: <input type="number" min="16" max="30" required></label></p>
+<p><label>Password: <input type="password" minlength="8" required></label></p>
+<p><label>DOB: <input type="date" required></label></p>
+<button type="submit">Register</button>
+</form>
+</body>
+</html>
