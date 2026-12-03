@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Greenfield College</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #26364a;
+      background-color: #f1f4f8;
+    }
+
+    header {
+      padding: 18px;
+      color: white;
+      background-color: #173b67;
+    }
+
+    nav a {
+      margin-right: 18px;
+      color: white;
+    }
+
+    main {
+      width: 85%;
+      margin: 25px auto;
+    }
+
+    .content {
+      display: flex;
+      gap: 20px;
+    }
+
+    article, aside {
+      padding: 18px;
+      background-color: white;
+    }
+
+    article {
+      flex: 3;
+    }
+
+    aside {
+      flex: 1;
+    }
+
+    @media (max-width: 650px) {
+      .content {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Greenfield College</h1>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="content">
+      <article id="about">
+        <h2>About Our College</h2>
+        <p>Greenfield College offers courses for students in many fields.</p>
+        <h2 id="courses">Courses</h2>
+        <p>Choose from science, business, and computer courses.</p>
+      </article>
+
+      <aside id="contact">
+        <h2>Contact</h2>
+        <p>Email: info@example.com</p>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
