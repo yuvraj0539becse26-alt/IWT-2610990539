@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College Cultural Fest</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #26364a;
+      background-color: #f1f4f8;
+    }
+
+    header {
+      padding: 25px;
+      color: white;
+      background-color: #763c20;
+      text-align: center;
+    }
+
+    main {
+      display: flex;
+      gap: 20px;
+      max-width: 950px;
+      margin: 25px auto;
+      padding: 0 15px;
+    }
+
+    .event, .details {
+      padding: 20px;
+      background-color: white;
+    }
+
+    .event {
+      flex: 2;
+    }
+
+    .details {
+      flex: 1;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 650px) {
+      main {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Chitkara Cultural Fest</h1>
+    <p>Music, performances, and student activities</p>
+  </header>
+
+  <main>
+    <section class="event">
+      <h2>Annual College Fest</h2>
+      <img src="event.jpg" alt="Students performing on stage at the college fest"
+           width="800" height="450" loading="lazy">
+      <p>Join us for a day of performances and activities.</p>
+    </section>
+
+    <aside class="details">
+      <h2>Event Details</h2>
+      <p>Date: 18 August</p>
+      <p>Time: 10 AM to 5 PM</p>
+      <p>Location: College Auditorium</p>
+    </aside>
+  </main>
+</body>
+</html>
